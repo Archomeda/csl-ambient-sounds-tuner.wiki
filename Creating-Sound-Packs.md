@@ -95,4 +95,4 @@ Creating a sound pack is fairly easy. Just follow the following steps.
 2. If you are all clear, copy the files to whatever location you have defined in the XML file, as long as it's a relative path to the root folder of your mod.
 
 # Package your mod and upload it
-Seriously, this is something that you can find out yourself.
+Seriously, this is something that you can find out yourself. The only thing that I note here (and you should really follow it), is that **you have to add Ambient Sounds Tuner as a dependency of your mod**.
