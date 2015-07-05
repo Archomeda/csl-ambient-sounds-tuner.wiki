@@ -79,7 +79,7 @@ Creating a sound pack is fairly easy. Just follow the following steps.
           <MaxVolume>2</MaxVolume>
           <Pitch>1</Pitch>
           <FadeLength>0.1</FadeLength>
-          <IsLoop>true</IsLoop>
+          <IsLoop>false</IsLoop>
           <Is3D>true</Is3D>
           <IsRandomTime>false</IsRandomTime>
       </AudioInfo>
