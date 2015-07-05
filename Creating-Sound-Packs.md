@@ -14,7 +14,7 @@ Creating a sound pack is fairly easy. Just follow the following steps.
       get { return new[] { "YourSoundPackFile.xml" }; }
   }
   ```
-  Here we have only one file. You can add as many files as you want, just be sure to put them between quotes and separate them with a comma. Having more files is currently a feature that is not really used, but it's possible that in the feature these files will be a 'proper sound pack'. So keep that in mind when creating these files.
+  Here we have only one file. You can add as many files as you want, just be sure to put them between quotes and separate them with a comma. Having more files is currently a feature that is not really used, but it's possible that in the future these files will be a 'proper sound pack'. So keep that in mind when creating these files.
 
 5. If you've done all these steps, the file should look something like this (of course, names can differ):
   ```csharp
