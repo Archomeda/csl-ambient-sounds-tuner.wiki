@@ -3,22 +3,8 @@ Creating a sound pack is fairly easy. Just follow the following steps.
 # Creating your mod
 1. You have to [create a custom mod](http://www.skylineswiki.com/Modding_API) first. You only have to read the overview and the part on how to start a mod in order to get familiar with the folder and file structure.
 
-2. Open your C# file that contains the class that implements `IUserMod`, here we call that class `YourSoundPackMod`.
-
-3. Define the `Name` and `Description` to whatever you want.
-
-4. Add the property `SoundPackFiles` to your class:
+2. You only have to create a bare class that implements IUserMod. If you've done that, the file should look something like this (of course, names can differ):
   ```csharp
-  public IEnumerable<string> SoundPackFiles
-  {
-      get { return new[] { "YourSoundPackFile.xml" }; }
-  }
-  ```
-  Here we have only one file. You can add as many files as you want, just be sure to put them between quotes and separate them with a comma. Having more files is currently a feature that is not really used, but it's possible that in the future these files will be a 'proper sound pack'. So keep that in mind when creating these files.
-
-5. If you've done all these steps, the file should look something like this (of course, names can differ):
-  ```csharp
-  using System.Collections.Generic;
   using ICities;
 
   namespace YourSoundPack
@@ -34,43 +20,42 @@ Creating a sound pack is fairly easy. Just follow the following steps.
           {
               get { return "This is the description of your sound pack"; }
           }
-
-          public IEnumerable<string> SoundPackFiles
-          {
-              get { return new[] { "YourSoundPackFile.xml" }; }
-          }
       }
   }
   ```
   That's all you have to do. You don't even have to have Visual Studio installed. You can put this file in the `Source` folder in the root folder of your mod (if you've read the Cities Skylines wiki you know what I'm referring to).
 
-# Creating your XML file(s)
+# Creating your XML file
 1. The mod is not finished yet! You have to define which sounds should have which audio files that you include in your sound pack mod.
 
-2. Create and open your XML file and add the following structure:
+2. Create and open the XML file `AmbientSoundsTuner.SoundPacks.xml` in the root folder of your mod, and add the following structure:
   ```xml
   <?xml version="1.0" encoding="utf-8"?>
-  <SoundPack name="YourSoundPackName" author="YourName" version="1">
-      <Ambients>
+  <SoundPacksFile version="1">
+      <SoundPacks>
+          <SoundPack name="YourSoundPackName">
+              <Ambients>
 
-      </Ambients>
-      <Animals>
+              </Ambients>
+              <Animals>
 
-      </Animals>
-      <Buildings>
+              </Animals>
+              <Buildings>
 
-      </Buildings>
-      <Vehicles>
+              </Buildings>
+              <Vehicles>
 
-      </Vehicles>
-      <Miscs>
+              </Vehicles>
+              <Miscs>
 
-      </Miscs>
-  </SoundPack>
+              </Miscs>
+          </SoundPack>
+      </SoundPacks>
+  </SoundPacksFile>
   ```
-  Please **do not** change the version declaration in the `SoundPack` element. This is for internal use only to check for different version structures, just in case if the XML file structure changes at some point. The current version is 1.
+  Please **do not** change the version declaration in the `SoundPacksFile` element. This is for internal use only to check for different version structures, just in case if the XML file structure changes at some point. The current version is 1.
 
-3. As you can see, there are five categories, and it's clear what those categories are. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals`:
+3. As you can see, there are five categories, and it's clear what those categories are. You can also have more than one sound pack by adding another `SoundPack` element within `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals`:
   ```xml
   <Animal type="Cow" name="Cow says moooooooooo">
       <AudioInfo>
