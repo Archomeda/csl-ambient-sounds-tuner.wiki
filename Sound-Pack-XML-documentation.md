@@ -1,4 +1,6 @@
 # Available sound types
+There are five categories in total in which you can define your custom sounds for your sound pack. Each category can only contain a certain set of sound types that are given below.
+
 ## Ambients
 - `Ambient`
   - Agricultural
