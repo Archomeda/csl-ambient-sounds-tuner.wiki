@@ -1,5 +1,7 @@
 Creating a sound pack is fairly easy. Just follow the following steps.
 
+**Please note** that this feature is still in beta. Although it's unlikely, it's possible that the steps to create a sound pack might change over time and require you to adopt these changes in your sound pack in order for it to work again.
+
 # Creating your mod
 1. You have to [create a custom mod](http://www.skylineswiki.com/Modding_API) first. You only have to read the overview and the part on how to start a mod in order to get familiar with the folder and file structure.
 
