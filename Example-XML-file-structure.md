@@ -85,9 +85,9 @@ You can also use the [YAML file structure](Example YAML file structure).
         </Vehicle>
       </Vehicles>
       <Miscs>
-        <Misc type="UI Clicks" name="Some click sound">
+        <Misc type="Building Bulldoze Sound" name="Some bulldoze sound">
           <AudioInfo>
-            <Clip>ClickClipFile.ogg</Clip>
+            <Clip>BulldozeClipFile.ogg</Clip>
             <Volume>1</Volume>
             <MaxVolume>1</MaxVolume>
             <Pitch>1</Pitch>
