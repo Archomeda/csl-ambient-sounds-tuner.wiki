@@ -72,10 +72,10 @@ SoundPacks:
       IsRandomTime: false
       Variations: []
   Miscs:
-  - Type: UI Clicks
-    Name: Some click sound
+  - Type: Building Bulldoze Sound
+    Name: Some bulldoze sound
     AudioInfo:
-      Clip: ClickClipFile.ogg
+      Clip: BulldozeClipFile.ogg
       Volume: 1
       MaxVolume: 1
       Pitch: 1
