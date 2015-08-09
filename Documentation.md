@@ -39,6 +39,7 @@ There are five categories in total in which you can define your custom sounds fo
   - Building Industrial
   - Building Metro Station
   - Nuclear Power Plant
+  - Oil Power Plant
   - Building Police Station
   - Building Power Plant Small
   - Solar Power Plant
@@ -46,6 +47,7 @@ There are five categories in total in which you can define your custom sounds fo
   - University
   - Water Outlet
   - Water Intake
+  - Water Treatment Plant
   - Wind Turbine
   - On Fire
   - On Upgrade
@@ -58,6 +60,7 @@ There are five categories in total in which you can define your custom sounds fo
   - Large Car Sound
   - Metro Movement
   - Police Car Siren
+  - Scooter Sound
   - Small Car Sound
   - Train Movement
   - Transport Arrive
