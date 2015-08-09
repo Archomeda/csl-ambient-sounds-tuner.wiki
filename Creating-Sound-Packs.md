@@ -27,54 +27,93 @@ Creating a sound pack is fairly easy. Just follow the following steps.
   ```
   That's all you have to do. You don't even have to have Visual Studio installed. You can put this file in the `Source` folder in the root folder of your mod (if you've read the Cities Skylines wiki you know what I'm referring to).
 
-# Creating your XML file
-1. The mod is not finished yet! You have to define which sounds should have which audio files that you include in your sound pack mod.
+# Creating your sound pack file
+The mod is not finished yet! You have to define which sounds should have which audio files that you include in your sound pack mod. You have two options, you can create an XML file, or a YAML file. Both provide the same features and only differ in syntax. You can choose whatever you prefer. If you provide both files, only the YAML file is used. For more advanced configuration, please check the [documentation](Documentation).
 
-2. Create and open the XML file `AmbientSoundsTuner.SoundPacks.xml` in the root folder of your mod, and add the following structure:
+## XML
+*An example XML file can be found [here](Example XML file structure).*
+
+1. Create and open the XML file `AmbientSoundsTuner.SoundPacks.xml` in the root folder of your mod, and add the following structure:
   ```xml
   <?xml version="1.0" encoding="utf-8"?>
   <SoundPacksFile version="1">
-      <SoundPacks>
-          <SoundPack name="YourSoundPackName">
-              <Ambients>
+    <SoundPacks>
+      <SoundPack name="YourSoundPackName">
+        <Ambients>
 
-              </Ambients>
-              <Animals>
+        </Ambients>
+        <Animals>
 
-              </Animals>
-              <Buildings>
+        </Animals>
+        <Buildings>
 
-              </Buildings>
-              <Vehicles>
+        </Buildings>
+        <Vehicles>
 
-              </Vehicles>
-              <Miscs>
+        </Vehicles>
+        <Miscs>
 
-              </Miscs>
-          </SoundPack>
-      </SoundPacks>
+        </Miscs>
+      </SoundPack>
+    </SoundPacks>
   </SoundPacksFile>
   ```
   Please **do not** change the version declaration in the `SoundPacksFile` element. This is for internal use only to check for different version structures, just in case if the XML file structure changes at some point. The current version is 1.
 
-3. As you can see, there are five categories, and it's clear what those categories are. You can also have more than one sound pack by adding another `SoundPack` element within `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals`:
+2. As you can see, there are five categories, and it's clear what those categories are. You can also have more than one sound pack by adding another `SoundPack` element within `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals`:
   ```xml
   <Animal type="Cow" name="Cow says moooooooooo">
-      <AudioInfo>
-          <Clip>Sounds/NotTotalyMoooooo.ogg</Clip>
-          <Volume>1</Volume>
-          <MaxVolume>2</MaxVolume>
-          <Pitch>1</Pitch>
-          <FadeLength>0.1</FadeLength>
-          <IsLoop>false</IsLoop>
-          <Is3D>true</Is3D>
-          <IsRandomTime>false</IsRandomTime>
-      </AudioInfo>
+    <AudioInfo>
+      <Clip>Sounds/NotTotalyMoooooo.ogg</Clip>
+      <Volume>1</Volume>
+      <MaxVolume>2</MaxVolume>
+      <Pitch>1</Pitch>
+      <FadeLength>0.1</FadeLength>
+      <IsLoop>false</IsLoop>
+      <Is3D>true</Is3D>
+      <IsRandomTime>false</IsRandomTime>
+    </AudioInfo>
   </Animal>
   ```
   Most options should have a clear meaning. Keep in mind that if you do not explicitly declare an element, it will have a default value. For numbers, this is 0. For booleans, this is false. For lists, this is an empty list. Etc.
 
-4. For more advanced configuration, please check the [documentation](Documentation).
+## YAML
+**YAML files are not yet available in the current live version on the Steam Workshop! They are currently only available in development builds!** If you want to use YAML, you have to wait before the mod gets updated to include this feature.
+
+*An example YAML file can be found [here](Example YAML file structure).*
+
+1. Create and open the YAML file `AmbientSoundsTuner.SoundPacks.yml` in the root folder of your mod, and add the following structure:
+  ```yaml
+  ConfigVersion: 1
+  SoundPacks:
+    - Name: YourSoundPackName
+      Ambients:
+
+      Animals:
+
+      Buildings:
+
+      Vehicles:
+
+      Miscs:
+  ```
+  Please **do not** change `ConfigVersion`. This is for internal use only to check for different version structures, just in case if the YAML file structure changes at some point. The current version is 1.
+
+2. As you can see, there are five categories, and it's clear what those categories are. You can also have more than one sound pack by adding another element to `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals` (note that YAML files use spaces as **whitespace indentation**, tabs are **not** allowed):
+  ```yaml
+  - Type: Cow
+    Name: Cow says moooooooooo
+    AudioInfo:
+      Clip: Sounds/NotTotalyMoooooo.ogg
+      Volume: 1
+      MaxVolume: 2
+      Pitch: 1
+      FadeLength: 0.1
+      IsLoop: false
+      Is3D: true
+      IsRandomTime: false
+  ```
+  Most options should have a clear meaning. Keep in mind that if you do not explicitly declare an element, it will have a default value. For numbers, this is 0. For booleans, this is false. For lists, this is an empty list. Etc.
 
 # Adding your sound files
 1. First of all: **You must own copyright of the audio files or have explicit authorization of the original copyright holder to share it on the Steam Workshop**. If you fail to do so, it's your own fault if it gets reported and removed from the Steam Workshop.
