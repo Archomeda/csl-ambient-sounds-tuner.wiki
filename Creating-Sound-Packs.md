@@ -28,7 +28,7 @@ Creating a sound pack is fairly easy. Just follow the following steps.
   That's all you have to do. You don't even have to have Visual Studio installed. You can put this file in the `Source` folder in the root folder of your mod (if you've read the Cities Skylines wiki you know what I'm referring to).
 
 # Creating your sound pack file
-The mod is not finished yet! You have to define which sounds should have which audio files that you include in your sound pack mod. You have two options, you can create an XML file, or a YAML file. Both provide the same features and only differ in syntax. You can choose whatever you prefer. If you provide both files, only the YAML file is used. For more advanced configuration, please check the [documentation](Documentation).
+The mod is not finished yet! You have to define which sounds should have which audio files that you include in your sound pack mod. You have two options, you can create an [XML file](#xml), or a [YAML file](#yaml). Both provide the same features and only differ in syntax. You can choose whatever you prefer. If you provide both files, only the YAML file is used. For more advanced configuration, please check the [documentation](Documentation).
 
 ## XML
 *An example XML file can be found [here](Example XML file structure).*
