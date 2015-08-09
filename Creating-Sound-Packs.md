@@ -74,7 +74,7 @@ Creating a sound pack is fairly easy. Just follow the following steps.
   ```
   Most options should have a clear meaning. Keep in mind that if you do not explicitly declare an element, it will have a default value. For numbers, this is 0. For booleans, this is false. For lists, this is an empty list. Etc.
 
-4. For more advanced configuration, please check the [documentation](Sound Pack XML documentation).
+4. For more advanced configuration, please check the [documentation](Documentation).
 
 # Adding your sound files
 1. First of all: **You must own copyright of the audio files or have explicit authorization of the original copyright holder to share it on the Steam Workshop**. If you fail to do so, it's your own fault if it gets reported and removed from the Steam Workshop.
