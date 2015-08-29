@@ -1,6 +1,6 @@
 To get you started, the following example file has been automatically generated from version 1.2.3. This example file shows the default game configuration and should help you getting an idea of how the game treats the sounds. An up-to-date version can be found locally as `%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\AmbientSoundsTuner\Example.AmbientSoundsTuner.SoundPacks.yml` after you've started a game at least once after subscribing to the mod.
 
-Note that most nodes are optional. The mod will automatically assign default values in case you leave them out. Booleans will be false, numbers will be 0 and strings and arrays will be empty.
+**Note** that if you decide to use this as a base for your sound pack, you shouldn't forget to remove *all* unused sounds. Otherwise you might get an error upon loading because the file "NOFILE" cannot be found. Also note that most nodes are optional. The mod will automatically assign default values in case you leave them out. Booleans will be false, numbers will be 0 and strings and arrays will be empty.
 
 You can also use the [XML file structure](Example XML file structure).
 
