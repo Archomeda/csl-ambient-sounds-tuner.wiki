@@ -36,7 +36,7 @@ The mod is not finished yet! You have to define which sounds should have which a
 1. Create and open the XML file `AmbientSoundsTuner.SoundPacks.xml` in the root folder of your mod, and add the following structure:
   ```xml
   <?xml version="1.0" encoding="utf-8"?>
-  <SoundPacksFile version="1">
+  <SoundPacksFile version="2">
     <SoundPacks>
       <SoundPack name="YourSoundPackName">
         <Ambients>
@@ -58,7 +58,7 @@ The mod is not finished yet! You have to define which sounds should have which a
     </SoundPacks>
   </SoundPacksFile>
   ```
-  Please **do not** change the version declaration in the `SoundPacksFile` element. This is for internal use only to check for different version structures, just in case if the XML file structure changes at some point. The current version is 1.
+  Please **do not** change the version declaration in the `SoundPacksFile` element. This is for internal use only to check for different version structures, just in case if the XML file structure changes at some point. The current version is 2.
 
 2. As you can see, there are five categories, and it's clear what those categories are. You can also have more than one sound pack by adding another `SoundPack` element within `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals`:
   ```xml
@@ -84,7 +84,7 @@ The mod is not finished yet! You have to define which sounds should have which a
 
 1. Create and open the YAML file `AmbientSoundsTuner.SoundPacks.yml` in the root folder of your mod, and add the following structure:
   ```yaml
-  ConfigVersion: 1
+  ConfigVersion: 2
   SoundPacks:
     - Name: YourSoundPackName
       Ambients:
@@ -97,7 +97,7 @@ The mod is not finished yet! You have to define which sounds should have which a
 
       Miscs:
   ```
-  Please **do not** change `ConfigVersion`. This is for internal use only to check for different version structures, just in case if the YAML file structure changes at some point. The current version is 1.
+  Please **do not** change `ConfigVersion`. This is for internal use only to check for different version structures, just in case if the YAML file structure changes at some point. The current version is 2.
 
 2. As you can see, there are five categories, and it's clear what those categories are. You can also have more than one sound pack by adding another element to `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals` (note that YAML files use spaces as **whitespace indentation**, tabs are **not** allowed):
   ```yaml
