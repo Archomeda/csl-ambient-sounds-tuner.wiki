@@ -78,8 +78,6 @@ The mod is not finished yet! You have to define which sounds should have which a
   Most options should have a clear meaning. Keep in mind that if you do not explicitly declare an element, it will have a default value. For numbers, this is 0. For booleans, this is false. For lists, this is an empty list. Etc.
 
 ## YAML
-**YAML files are not yet available in the current live version on the Steam Workshop! They are currently only available in development builds!** If you want to use YAML, you have to wait before the mod gets updated to include this feature.
-
 *An example YAML file can be found [here](Example YAML file structure).*
 
 1. Create and open the YAML file `AmbientSoundsTuner.SoundPacks.yml` in the root folder of your mod, and add the following structure:
