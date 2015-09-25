@@ -6,7 +6,7 @@ You can also use the [YAML file structure](Example YAML file structure).
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<SoundPacksFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="1">
+<SoundPacksFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" version="2">
   <SoundPacks>
     <SoundPack name="Default">
       <Ambients>
@@ -663,7 +663,7 @@ You can also use the [YAML file structure](Example YAML file structure).
         </Building>
       </Buildings>
       <Vehicles>
-        <Vehicle type="Aircraft Movement" name="Aircraft Engine">
+        <Vehicle type="Aircraft Sound" name="Aircraft Engine">
           <AudioInfo>
             <Clip>NOFILE</Clip>
             <Volume>0.5</Volume>
