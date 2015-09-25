@@ -5,7 +5,7 @@ To get you started, the following example file has been automatically generated 
 You can also use the [XML file structure](Example XML file structure).
 
 ```yaml
-ConfigVersion: 1
+ConfigVersion: 2
 SoundPacks:
 - Name: Default
   Ambients:
@@ -593,7 +593,7 @@ SoundPacks:
       IsRandomTime: false
       Variations: []
   Vehicles:
-  - Type: Aircraft Movement
+  - Type: Aircraft Sound
     Name: Aircraft Engine
     AudioInfo:
       Clip: NOFILE
