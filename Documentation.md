@@ -54,7 +54,7 @@ There are five categories in total in which you can define your custom sounds fo
 
 ## Vehicles
 - `Vehicle`
-  - Aircraft Movement
+  - Aircraft Sound
   - Ambulance Siren
   - Fire Truck Siren
   - Large Car Sound
