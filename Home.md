@@ -3,6 +3,7 @@ Welcome to the Ambient Sounds Tuner wiki!
 # Sound packs
 - [How to create a sound pack](Creating Sound Packs)
 - [Documentation](Documentation)
+- [Version history](Version history)
 
 ## Examples
 - [XML file structure](Example XML file structure)
