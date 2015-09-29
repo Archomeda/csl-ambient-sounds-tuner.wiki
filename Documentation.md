@@ -1,82 +1,95 @@
 # Available sound types
-There are five categories in total in which you can define your custom sounds for your sound pack. Each category can only contain a certain set of sound types that are given below.
+There are six categories in total in which you can define your custom sounds for your sound pack. Each category can only contain a certain set of sound types that are given below.
+
+When a DLC is required for a certain sound, it will be listed next to the item in superscript, e.g. <sup>After Dark DLC</sup>. Note that, even if you make use of a sound that's DLC only, your sound pack works just fine without that DLC. Ambient Sounds Tuner ignores the sounds that require a particular DLC that is currently not installed.
 
 ## Ambients
-- `Ambient`
-  - Agricultural
-  - City
-  - Forest
-  - Industrial
-  - Plaza
-  - Sea
-  - Stream
-  - Suburban
-  - World
+*For XML files: Each XML element within `Ambients` is named `Ambient`, check the [example](Example XML file structure).*
+- Agricultural
+- City
+- Forest
+- Industrial
+- Plaza
+- Sea
+- Stream
+- Suburban
+- World
+
+## AmbientsNight
+*For XML files: Each XML element within `AmbientsNight` is named `AmbientNight`, check the [example](Example XML file structure).*
+- Agricultural
+- City
+- Forest
+- Leisure
+- Suburban
+- Tourist
 
 ## Animals
-- `Animal`
-  - Cow
-  - Pig
-  - Seagull
+*For XML files: Each XML element within `Animals` is named `Animal`, check the [example](Example XML file structure).*
+- Cow
+- Pig
+- Seagull
 
 ## Buildings
-- `Building`
-  - Advanced Wind Turbine
-  - Building Airport
-  - Building Bus Depot
-  - Cemetery
-  - Coal Power Plant
-  - Building Commercial
-  - Crematory
-  - Elementary School
-  - Building Fire Station
-  - Fusion Power Plant
-  - Building Harbor
-  - High School
-  - Building Hospital
-  - Dam Power House
-  - Combustion Plant
-  - Building Industrial
-  - Building Metro Station
-  - Nuclear Power Plant
-  - Oil Power Plant
-  - Building Police Station
-  - Building Power Plant Small
-  - Solar Power Plant
-  - Building Train Station
-  - University
-  - Water Outlet
-  - Water Intake
-  - Water Treatment Plant
-  - Wind Turbine
-  - On Fire
-  - On Upgrade
+*For XML files: Each XML element within `Buildings` is named `Building`, check the [example](Example XML file structure).*
+- Advanced Wind Turbine
+- Building Airport
+- Building Bus Depot
+- Casino <sup>After Dark DLC</sup>
+- Cemetery
+- Coal Power Plant
+- Building Commercial
+- Crematory
+- Elementary School
+- Building Fire Station
+- Fusion Power Plant
+- Building Harbor
+- High School
+- Building Hospital
+- Dam Power House
+- Combustion Plant
+- Building Industrial
+- Building Metro Station
+- Nuclear Power Plant
+- Oil Power Plant
+- Building Police Station
+- Building Power Plant Small
+- Solar Power Plant
+- Building Train Station
+- University
+- Water Outlet
+- Water Intake
+- Water Treatment Plant
+- Wind Turbine
+- Zoo <sup>After Dark DLC</sup>
+- On Fire
+- On Upgrade
 
 ## Vehicles
-- `Vehicle`
-  - Aircraft Sound
-  - Ambulance Siren
-  - Fire Truck Siren
-  - Large Car Sound
-  - Metro Movement
-  - Police Car Siren
-  - Scooter Sound
-  - Small Car Sound
-  - Train Movement
-  - Transport Arrive
+*For XML files: Each XML element within `Vehicles` is named `Vehicle`, check the [example](Example XML file structure).*
+- Aircraft Sound
+- Ambulance Siren
+- Fire Truck Siren
+- Large Car Sound
+- Metro Movement
+- Police Car Siren
+- Scooter Sound
+- Small Car Sound
+- Train Movement
+- Transport Arrive
 
 ## Miscs
-- `Misc`
-  - Building Bulldoze Sound
-  - Building Placement Sound
-  - Prop Bulldoze Sound
-  - Prop Placement Sound
-  - Road Bulldoze Sound
-  - Road Draw Sound
-  - Road Placement Sound
-  - Zone Fill Sound
+*For XML files: Each XML element within `Miscs` is named `Misc`, check the [example](Example XML file structure).*
+- Building Bulldoze Sound
+- Building Placement Sound
+- Prop Bulldoze Sound
+- Prop Placement Sound
+- Road Bulldoze Sound
+- Road Draw Sound
+- Road Placement Sound
+- Zone Fill Sound
 
-*Note that the UI clicks are not available. This is not a bug; it's a technical limitation.*
+Note that the UI clicks are not available. This is not a bug; it's a technical limitation.
 
 # AudioInfo
 Each `AudioInfo` can contain the following elements:
