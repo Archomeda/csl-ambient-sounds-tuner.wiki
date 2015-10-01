@@ -117,6 +117,79 @@ SoundPacks:
       Is3D: false
       IsRandomTime: true
       Variations: []
+  AmbientsNight:
+  - Type: Agricultural
+    Name: Ambient Agricultural Night
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 1
+      IsLoop: true
+      Is3D: false
+      IsRandomTime: true
+      Variations: []
+  - Type: City
+    Name: Ambient City Night
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 1
+      IsLoop: true
+      Is3D: false
+      IsRandomTime: true
+      Variations: []
+  - Type: Forest
+    Name: Ambient Forest Night
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 1
+      IsLoop: true
+      Is3D: false
+      IsRandomTime: true
+      Variations: []
+  - Type: Leisure
+    Name: Ambient Leisure Night
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 1
+      IsLoop: true
+      Is3D: false
+      IsRandomTime: true
+      Variations: []
+  - Type: Suburban
+    Name: Ambient Suburban Night
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 1
+      IsLoop: true
+      Is3D: false
+      IsRandomTime: true
+      Variations: []
+  - Type: Tourist
+    Name: Ambient Tourist Night
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 1
+      IsLoop: true
+      Is3D: false
+      IsRandomTime: true
+      Variations: []
   Animals:
   - Type: Cow
     Name: Cow
@@ -244,92 +317,8 @@ SoundPacks:
       Is3D: true
       IsRandomTime: true
       Variations: []
-  - Type: Building Airport
-    Name: Building Airport
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Building Bus Depot
-    Name: Building Bus Depot
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Cemetery
-    Name: Building Cemetary
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
   - Type: Coal Power Plant
     Name: Building Power Plant Large
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Building Commercial
-    Name: Building Commercial
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Crematory
-    Name: Building Crematory
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Elementary School
-    Name: Building Elementary School
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Building Fire Station
-    Name: Building Fire Station
     AudioInfo:
       Clip: NOFILE
       Volume: 1
@@ -352,42 +341,6 @@ SoundPacks:
       Is3D: true
       IsRandomTime: true
       Variations: []
-  - Type: Building Harbor
-    Name: Building Harbor
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: High School
-    Name: Building High School
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Building Hospital
-    Name: Building Hospital
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
   - Type: Dam Power House
     Name: Building Hydro Power Plant
     AudioInfo:
@@ -402,30 +355,6 @@ SoundPacks:
       Variations: []
   - Type: Combustion Plant
     Name: Building Incineration Plant
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Building Industrial
-    Name: Building Industrial
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 0.5
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Building Metro Station
-    Name: Building Metro Station
     AudioInfo:
       Clip: NOFILE
       Volume: 1
@@ -460,18 +389,6 @@ SoundPacks:
       Is3D: true
       IsRandomTime: true
       Variations: []
-  - Type: Building Police Station
-    Name: Building Police Station
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
   - Type: Building Power Plant Small
     Name: Building Power Plant Small
     AudioInfo:
@@ -486,30 +403,6 @@ SoundPacks:
       Variations: []
   - Type: Solar Power Plant
     Name: Building Solar Plant
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Building Train Station
-    Name: Building Train Station
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: University
-    Name: Building University
     AudioInfo:
       Clip: NOFILE
       Volume: 1
@@ -568,6 +461,210 @@ SoundPacks:
       Is3D: true
       IsRandomTime: true
       Variations: []
+  - Type: Cemetery
+    Name: Building Cemetary
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Crematory
+    Name: Building Crematory
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Elementary School
+    Name: Building Elementary School
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Fire Station
+    Name: Building Fire Station
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: High School
+    Name: Building High School
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Hospital
+    Name: Building Hospital
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Police Station
+    Name: Building Police Station
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: University
+    Name: Building University
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Airport
+    Name: Building Airport
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Bus Depot
+    Name: Building Bus Depot
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Harbor
+    Name: Building Harbor
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Metro Station
+    Name: Building Metro Station
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Train Station
+    Name: Building Train Station
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Casino
+    Name: Building Casino
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Zoo
+    Name: Building Zoo
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Commercial
+    Name: Building Commercial
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Building Industrial
+    Name: Building Industrial
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 0.5
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
   - Type: On Fire
     Name: Fire
     AudioInfo:
@@ -605,30 +702,6 @@ SoundPacks:
       Is3D: true
       IsRandomTime: true
       Variations: []
-  - Type: Ambulance Siren
-    Name: Siren Ambulance
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
-  - Type: Fire Truck Siren
-    Name: Siren Fire Truck
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 3
-      MaxVolume: 3
-      Pitch: 0.8
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
   - Type: Large Car Sound
     Name: Car Engine Large
     AudioInfo:
@@ -653,13 +726,13 @@ SoundPacks:
       Is3D: true
       IsRandomTime: true
       Variations: []
-  - Type: Police Car Siren
-    Name: Siren Ambulance
+  - Type: Small Car Sound
+    Name: Car Engine Small
     AudioInfo:
       Clip: NOFILE
-      Volume: 1
-      MaxVolume: 1
-      Pitch: 1
+      Volume: 1.5
+      MaxVolume: 1.5
+      Pitch: 0.5
       FadeLength: 0.5
       IsLoop: true
       Is3D: true
@@ -677,23 +750,47 @@ SoundPacks:
       Is3D: true
       IsRandomTime: true
       Variations: []
-  - Type: Small Car Sound
-    Name: Car Engine Small
-    AudioInfo:
-      Clip: NOFILE
-      Volume: 1.5
-      MaxVolume: 1.5
-      Pitch: 0.5
-      FadeLength: 0.5
-      IsLoop: true
-      Is3D: true
-      IsRandomTime: true
-      Variations: []
   - Type: Train Movement
     Name: Train Movement
     AudioInfo:
       Clip: NOFILE
       Volume: 0.5
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Ambulance Siren
+    Name: Siren Ambulance
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
+      MaxVolume: 1
+      Pitch: 1
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Fire Truck Siren
+    Name: Siren Fire Truck
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 3
+      MaxVolume: 3
+      Pitch: 0.8
+      FadeLength: 0.5
+      IsLoop: true
+      Is3D: true
+      IsRandomTime: true
+      Variations: []
+  - Type: Police Car Siren
+    Name: Siren Ambulance
+    AudioInfo:
+      Clip: NOFILE
+      Volume: 1
       MaxVolume: 1
       Pitch: 1
       FadeLength: 0.5
@@ -798,8 +895,6 @@ SoundPacks:
       Is3D: false
       IsRandomTime: false
       Variations: []
-  - 
-  - 
   - Type: Zone Fill Sound
     Name: Zone Fill
     AudioInfo:
