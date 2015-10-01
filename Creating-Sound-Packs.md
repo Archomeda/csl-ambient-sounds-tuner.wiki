@@ -25,7 +25,7 @@ Creating a sound pack is fairly easy. Just follow the following steps.
       }
   }
   ```
-  That's all you have to do. You don't even have to have Visual Studio installed. You can put this file in the `Source` folder in the root folder of your mod (if you've read the Cities Skylines wiki you know what I'm referring to).
+  That's all you have to do. You don't even have to have Visual Studio installed. You can put this file in the `Source` folder in the root folder of your mod (if you've read the Cities Skylines wiki you know what I'm referring to). Just don't forget the file should have the extension `.cs`, and not `.txt`.
 
 # Creating your sound pack file
 The mod is not finished yet! You have to define which sounds should have which audio files that you include in your sound pack mod. You have two options, you can create an [XML file](#xml), or a [YAML file](#yaml). Both provide the same features and only differ in syntax. You can choose whatever you prefer. If you provide both files, only the YAML file is used. For more advanced configuration, please check the [documentation](Documentation).
@@ -42,6 +42,9 @@ The mod is not finished yet! You have to define which sounds should have which a
         <Ambients>
 
         </Ambients>
+        <AmbientsNight>
+
+        </AmbientsNight>
         <Animals>
 
         </Animals>
@@ -58,9 +61,9 @@ The mod is not finished yet! You have to define which sounds should have which a
     </SoundPacks>
   </SoundPacksFile>
   ```
-  Please **do not** change the version declaration in the `SoundPacksFile` element. This is for internal use only to check for different version structures, just in case if the XML file structure changes at some point. The current version is 2.
+  Please **do not** change the version declaration in the `SoundPacksFile` element, do this only when there's a newer version and you want to upgrade. This is for internal use only to check for different version structures, just in case if the XML file structure changes at some point. The current version is 2.
 
-2. As you can see, there are five categories, and it's clear what those categories are. You can also have more than one sound pack by adding another `SoundPack` element within `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals`:
+2. As you can see, there are six categories, and it's clear what those categories are. You can also have more than one sound pack by adding another `SoundPack` element within `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals`:
   ```xml
   <Animal type="Cow" name="Cow says moooooooooo">
     <AudioInfo>
@@ -87,6 +90,8 @@ The mod is not finished yet! You have to define which sounds should have which a
     - Name: YourSoundPackName
       Ambients:
 
+      AmbientsNight:
+
       Animals:
 
       Buildings:
@@ -95,9 +100,9 @@ The mod is not finished yet! You have to define which sounds should have which a
 
       Miscs:
   ```
-  Please **do not** change `ConfigVersion`. This is for internal use only to check for different version structures, just in case if the YAML file structure changes at some point. The current version is 2.
+  Please **do not** change `ConfigVersion`, do this only when there's a newer version and you want to upgrade. This is for internal use only to check for different version structures, just in case if the YAML file structure changes at some point. The current version is 2.
 
-2. As you can see, there are five categories, and it's clear what those categories are. You can also have more than one sound pack by adding another element to `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals` (note that YAML files use spaces as **whitespace indentation**, tabs are **not** allowed):
+2. As you can see, there are six categories, and it's clear what those categories are. You can also have more than one sound pack by adding another element to `SoundPacks`. In this tutorial, we want to add a custom sound for cows. Since the cow is an animal, this should be declared in the `Animals` section. For that, we add the following in `Animals` (note that YAML files use spaces as **whitespace indentation**, tabs are **not** allowed):
   ```yaml
   - Type: Cow
     Name: Cow says moooooooooo
